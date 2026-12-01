@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="page-auth">
+  <main class="carte-auth">
+    <h1>Inscription</h1>
+
+    <form id="inscription" novalidate>
+      <label for="nom">Nom</label>
+      <input id="nom" name="nom" type="text" autocomplete="name" required>
+      <small class="erreur" id="err-nom"></small>
+
+      <label for="email">E-mail</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <small class="erreur" id="err-email"></small>
+
+      <label for="password">Mot de passe</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+      <small class="erreur" id="err-password"></small>
+
+      <label for="confirm-password">Confirmation</label>
+      <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" required>
+      <small class="erreur" id="err-confirm-password"></small>
+
+      <button type="submit">S'inscrire</button>
+    </form>
+
+    <p class="lien-auth">
+      Déjà un compte ? <a href="login.html">Se connecter</a>
+    </p>
+  </main>
+</body>
+</html>

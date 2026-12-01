@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Suivi des étudiants</h1>
+    <a href="login.html">Déconnexion</a>
+  </header>
+
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="dashboard.html">Tableau de bord</a></li>
+      <li><a href="#stats">Statistiques</a></li>
+      <li><a href="#graphiques">Graphiques</a></li>
+      <li><a href="#inscriptions">Inscriptions</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="stats" aria-label="Statistiques">
+      <article>
+        <h2>Étudiants</h2>
+        <p>124</p>
+      </article>
+      <article>
+        <h2>Présence</h2>
+        <p>92 %</p>
+      </article>
+      <article>
+        <h2>Moyenne</h2>
+        <p>13,4</p>
+      </article>
+      <article>
+        <h2>TP rendus</h2>
+        <p>87 %</p>
+      </article>
+    </section>
+
+    <section id="graphiques" aria-label="Graphiques">
+      <article class="graphique">
+        <h2>Inscriptions par mois</h2>
+        <canvas id="graph-inscriptions"></canvas>
+      </article>
+      <article class="graphique">
+        <h2>Répartition par filière</h2>
+        <canvas id="graph-filieres"></canvas>
+      </article>
+    </section>
+
+    <section id="inscriptions" aria-label="Dernières inscriptions">
+      <table>
+        <caption>5 dernières inscriptions</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nom</th>
+            <th scope="col">E-mail</th>
+            <th scope="col">Filière</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Yasmine El Amrani</td>
+            <td>y.elamrani@ecole.fr</td>
+            <td>Développement Web</td>
+            <td>01/12/2026</td>
+          </tr>
+          <tr>
+            <td>Lucas Moreau</td>
+            <td>l.moreau@ecole.fr</td>
+            <td>Design UX/UI</td>
+            <td>30/11/2026</td>
+          </tr>
+          <tr>
+            <td>Inès Benali</td>
+            <td>i.benali@ecole.fr</td>
+            <td>Data &amp; IA</td>
+            <td>29/11/2026</td>
+          </tr>
+          <tr>
+            <td>Thomas Petit</td>
+            <td>t.petit@ecole.fr</td>
+            <td>Développement Web</td>
+            <td>28/11/2026</td>
+          </tr>
+          <tr>
+            <td>Sarah Mansouri</td>
+            <td>s.mansouri@ecole.fr</td>
+            <td>Cybersécurité</td>
+            <td>27/11/2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
