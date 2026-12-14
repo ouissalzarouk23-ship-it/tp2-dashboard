@@ -1,3 +1,139 @@
 [aria-invalid="true"] {
   border: 2px solid red;
 }
+:root {
+  --couleur-principale: #2563eb;
+  --couleur-fond: #f1f5f9;
+  --couleur-carte: #ffffff;
+  --couleur-texte: #1e293b;
+  --couleur-bordure: #e2e8f0;
+  --rayon: 12px;
+}
+
+/* --- MOBILE D'ABORD : 1 colonne --- */
+.page-dashboard {
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  min-height: 100vh;
+}
+
+.header-dashboard {
+  display: flex; /* Flexbox pour l'en-tête */
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--couleur-carte);
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.btn-deconnexion {
+  background: var(--couleur-principale);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--rayon);
+  text-decoration: none;
+}
+
+.menu-dashboard {
+  display: flex; /* Flexbox pour le menu */
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--couleur-carte);
+}
+
+.menu-dashboard a {
+  text-decoration: none;
+  color: var(--couleur-texte);
+  font-weight: bold;
+}
+
+main {
+  padding: 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.cartes {
+  display: grid; /* Grid pour les cartes */
+  gap: 1rem;
+}
+
+.carte {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: 1rem;
+  text-align: center;
+}
+
+.carte p {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.graphiques {
+  display: grid;
+  gap: 1rem;
+}
+
+.graphique {
+  position: relative;
+  height: 18rem; 
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--couleur-carte);
+  border-radius: var(--rayon);
+  overflow: hidden;
+}
+
+caption {
+  font-weight: bold;
+  padding: 0.8rem;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.8rem;
+  border-bottom: 1px solid var(--couleur-bordure);
+  text-align: left;
+}
+
+/* --- TABLETTE : 768px --- */
+@media (min-width: 768px) {
+  .cartes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .graphiques {
+    grid-template-columns: 1fr 1fr; /* côte à côte */
+  }
+}
+
+/* --- PC : 1024px --- */
+@media (min-width: 1024px) {
+  .page-dashboard {
+    display: grid; /* Grid pour la page */
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: auto 1fr;
+  }
+  .header-dashboard {
+    grid-column: 1 / -1;
+  }
+  .menu-dashboard {
+    flex-direction: column; /* menu en barre latérale */
+    grid-row: 2;
+  }
+  main {
+    grid-column: 2;
+  }
+  .cartes {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-dashboard">
+
+  <header class="header-dashboard">
+    <h1>Tableau de bord</h1>
+    <a href="login.html" class="btn-deconnexion">Déconnexion</a>
+  </header>
+
+  <nav class="menu-dashboard">
+    <a href="#">Accueil</a>
+    <a href="#">Étudiants</a>
+    <a href="#">Statistiques</a>
+    <a href="#">Paramètres</a>
+  </nav>
+
+  <main>
+    <!-- 4 cartes -->
+    <section class="cartes">
+      <article class="carte">
+        <h2>Étudiants</h2>
+        <p>124</p>
+      </article>
+      <article class="carte">
+        <h2>Présence</h2>
+        <p>92 %</p>
+      </article>
+      <article class="carte">
+        <h2>Moyenne</h2>
+        <p>13,4</p>
+      </article>
+      <article class="carte">
+        <h2>TP rendus</h2>
+        <p>87 %</p>
+      </article>
+    </section>
+
+    <!-- 2 graphiques -->
+    <section class="graphiques">
+      <div class="graphique">
+        <h2>Inscriptions par mois</h2>
+        <canvas id="graph-inscriptions"></canvas>
+      </div>
+      <div class="graphique">
+        <h2>Répartition par filière</h2>
+        <canvas id="graph-repartition"></canvas>
+      </div>
+    </section>
+
+    <!-- Tableau -->
+    <table>
+      <caption>5 dernières inscriptions</caption>
+      <thead>
+        <tr>
+          <th scope="col">Nom</th>
+          <th scope="col">Prénom</th>
+          <th scope="col">Filière</th>
+          <th scope="col">Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>El Fassi</td><td>Salma</td><td>Informatique</td><td>12/12/2026</td></tr>
+        <tr><td>Benali</td><td>Youssef</td><td>Math</td><td>11/12/2026</td></tr>
+        <tr><td>Amrani</td><td>Nadia</td><td>Physique</td><td>10/12/2026</td></tr>
+        <tr><td>Idrissi</td><td>Omar</td><td>SVT</td><td>09/12/2026</td></tr>
+        <tr><td>Chraibi</td><td>Imane</td><td>Économie</td><td>08/12/2026</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</body>
+</html>
